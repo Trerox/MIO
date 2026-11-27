@@ -1,0 +1,8 @@
+{
+  "prediction_data": "validation",
+  "data_sha256": "9f760885b9997063fd2a828acc961003acdb1e52569da9f37689ddef11dcf92f",
+  "model_sha256": "247a6053901182db8a65e488221f3e3fdf14279837ad9e165f40e75e3acddac1",
+  "predictions_sha256": "c6f1d0d6f4bab9f2aba98678faeb5401cf0e80345b8f6c37ffc5d1cd16163ee2",
+  "predict_source_sha256": "274324fa64142cbcc8bdf23886b423e296657ee90c2f1f3914c0260ebe2f66f4",
+  "threshold": 0.5
+}

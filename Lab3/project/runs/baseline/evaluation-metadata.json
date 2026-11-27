@@ -1,0 +1,6 @@
+{
+  "reference_data": "validation",
+  "reference_sha256": "9f760885b9997063fd2a828acc961003acdb1e52569da9f37689ddef11dcf92f",
+  "predictions_sha256": "c6f1d0d6f4bab9f2aba98678faeb5401cf0e80345b8f6c37ffc5d1cd16163ee2",
+  "evaluate_source_sha256": "d3768442f4249bc7a1fc8daaaad85f5befef515cfa336521b5cc8395ea0df421"
+}

@@ -1,0 +1,15 @@
+{
+  "training_data": "train",
+  "train_sha256": "c5d3e91e9ba758b8499bc825b34ce1f8f8392c31cb7205b3e3f3f122f51444e5",
+  "train_rows": 180,
+  "model_sha256": "247a6053901182db8a65e488221f3e3fdf14279837ad9e165f40e75e3acddac1",
+  "config_sha256": "54d6738ded7586f9b07d6836b136e3c540e0e0b76e238241157c054e74bec5ff",
+  "source_sha256": {
+    "src/__init__.py": "889f3bd79bacad9fef1a3ea1dffba0e059b10d114e20fcd58e99e99faa2033f9",
+    "src/features.py": "ed5200da491cd0c9bc400df2d3ff3d01d4b3fc3572021d6b7b2be5081df222ba",
+    "src/components.py": "a9dec6b689da5761a8b17afcbbad899009e6525f185c3a52a59d9a54812ab58f",
+    "train.py": "4ecdd96c3fcf7e10b85b67722157e613adbb3634e33bd764aa49d5e29e0a0438"
+  },
+  "python": "3.12.10",
+  "sklearn": "1.9.0"
+}

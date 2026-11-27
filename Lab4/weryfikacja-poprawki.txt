@@ -1,0 +1,71 @@
+# Weryfikacja poprawki z przeglądu kodu (Lab 4)
+# Data: 2026-11-27
+# Zakres poprawki:
+# - Lab3/project/src/components.py (write_json: dodano newline="\n")
+# - Lab3/project/tests/test_part1_features_and_train.py (asercje braku CRLF w config.json i metadata.json)
+# - Lab3/project/runs/baseline/ (odtworzony od zera zgodnie z README.md)
+
+=== 1. Odtworzenie przebiegu runs/baseline (train -> predict -> evaluate -> check_run) ===
+Saved fitted model pipeline to runs\baseline; training rows: 180. Quality has not been evaluated.
+Saved 60 predictions to runs\baseline. No model fitting or quality evaluation performed.
+{
+  "n": 60,
+  "tp": 6,
+  "tn": 40,
+  "fp": 0,
+  "fn": 14,
+  "errors": 14,
+  "precision": 1.0,
+  "recall": 0.3
+}
+PASS: artifacts support held-out evaluation of the saved 6-feature pipeline without data leakage.
+
+=== 2. Ponowne użycie zapisanego modelu bez uczenia (predict_raw_texts) ===
+RELOAD_CHECK: [{'p_spam': 0.20888463621766068, 'prediction': 'ham'}, {'p_spam': 1.0, 'prediction': 'spam'}]
+
+=== 3. Zestaw testów (python -m pytest -v) ===
+platform win32 -- Python 3.12.10, pytest-9.1.0, pluggy-1.6.0
+collected 14 items
+
+tests/test_part1_features_and_train.py::test_extract_features_edge_cases PASSED [  7%]
+tests/test_part1_features_and_train.py::test_extract_features_no_words_only_symbols PASSED [ 14%]
+tests/test_part1_features_and_train.py::test_extract_features_matches_lab2_reference_if_present PASSED [ 21%]
+tests/test_part1_features_and_train.py::test_label_and_id_never_enter_model_input PASSED [ 28%]
+tests/test_part1_features_and_train.py::test_train_creates_reusable_pipeline_and_refuses_overwrite PASSED [ 35%]
+tests/test_part1_features_and_train.py::test_load_split_rejects_tampered_csv PASSED [ 42%]
+tests/test_part2_predict_and_evaluate.py::test_counts_and_metrics_precision_recall PASSED [ 50%]
+tests/test_part2_predict_and_evaluate.py::test_counts_and_metrics_zero_predicted_positives PASSED [ 57%]
+tests/test_part2_predict_and_evaluate.py::test_evaluate_joins_by_message_id_regardless_of_order PASSED [ 64%]
+tests/test_part2_predict_and_evaluate.py::test_cold_reload_prediction_in_separate_process_without_refitting PASSED [ 71%]
+tests/test_part3_audit_and_e2e.py::test_check_run_passes_on_valid_end_to_end_run PASSED [ 78%]
+tests/test_part3_audit_and_e2e.py::test_check_run_rejects_evaluation_on_training_split PASSED [ 85%]
+tests/test_part3_audit_and_e2e.py::test_check_run_rejects_tampered_predictions PASSED [ 92%]
+tests/test_part3_audit_and_e2e.py::test_check_run_rejects_tampered_metrics PASSED [100%]
+
+14 passed in 12.23s
+
+=== 4. Końce linii (LF) i zgodność SHA-256 ===
+EOL runs\baseline\config.json: CRLF=0, LF=14, sha256=3800db7c7555...
+EOL runs\baseline\evaluation-metadata.json: CRLF=0, LF=6, sha256=7f176eb60469...
+EOL runs\baseline\metadata.json: CRLF=0, LF=15, sha256=a6177a95092a...
+EOL runs\baseline\metrics.json: CRLF=0, LF=10, sha256=a6c9e5adeed0...
+EOL runs\baseline\prediction-metadata.json: CRLF=0, LF=8, sha256=23581f2c2bd9...
+EOL runs\baseline\predictions.csv: CRLF=0, LF=61, sha256=c6f1d0d6f4ba...
+EOL runs\baseline\source\evaluate.py: CRLF=0, LF=51, sha256=d3768442f424...
+EOL runs\baseline\source\predict.py: CRLF=0, LF=75, sha256=274324fa6414...
+EOL runs\baseline\source\src\__init__.py: CRLF=0, LF=1, sha256=889f3bd79bac...
+EOL runs\baseline\source\src\components.py: CRLF=0, LF=148, sha256=f4103f15de35...
+EOL runs\baseline\source\src\features.py: CRLF=0, LF=78, sha256=ed5200da491c...
+EOL runs\baseline\source\train.py: CRLF=0, LF=95, sha256=4ecdd96c3fcf...
+config_sha256 match: True 3800db7c75558acf462bbd68e94bb4042ab31d51fd87b55fbf4bb9ebf2b97b02
+
+=== 5. git ls-files --eol (spójność indeksu i kopii roboczej) ===
+i/lf    w/lf    attr/-text            	Lab3/project/runs/baseline/config.json
+i/lf    w/lf    attr/-text            	Lab3/project/runs/baseline/evaluation-metadata.json
+i/lf    w/lf    attr/-text            	Lab3/project/runs/baseline/metadata.json
+i/lf    w/lf    attr/-text            	Lab3/project/runs/baseline/metrics.json
+i/-text w/-text attr/                 	Lab3/project/runs/baseline/model.joblib
+i/lf    w/lf    attr/-text            	Lab3/project/runs/baseline/prediction-metadata.json
+i/lf    w/lf    attr/-text            	Lab3/project/runs/baseline/predictions.csv
+i/lf    w/lf    attr/-text            	Lab3/project/src/components.py
+i/lf    w/lf    attr/-text            	Lab3/project/tests/test_part1_features_and_train.py

@@ -66,6 +66,8 @@ def test_train_creates_reusable_pipeline_and_refuses_overwrite(tmp_path: Path):
     assert (run_dir / "model.joblib").exists()
     assert (run_dir / "config.json").exists()
     assert (run_dir / "metadata.json").exists()
+    assert b"\r\n" not in (run_dir / "config.json").read_bytes()
+    assert b"\r\n" not in (run_dir / "metadata.json").read_bytes()
 
     model, meta = load_model(run_dir)
     assert meta["training_data"] == "train"

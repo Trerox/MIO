@@ -92,7 +92,7 @@ def counts_and_metrics(y: Sequence[int], predicted: Sequence[int]) -> dict[str, 
 
 
 def write_json(path: Path | str, value: Any) -> None:
-    with Path(path).open("x", encoding="utf-8") as stream:
+    with Path(path).open("x", encoding="utf-8", newline="\n") as stream:
         json.dump(value, stream, indent=2)
         stream.write("\n")
 

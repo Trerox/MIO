@@ -1,0 +1,28 @@
+Split: test
+Total: 200 | Correct: 198 | Errors: 2 | Accuracy: 0.9900 | Macro-F1: 0.9900
+
+Top directed confusions (true -> pred):
+  7 -> 9: 1
+  3 -> 2: 1
+
+Misclassified images:
+------------------------------------------------
+digit-4c5c0534e4b8 (images/digit-4c5c0534e4b8.png) | true=3 | pred=2 | runner_up=9 | margin=0.9837
+      --%%##..  
+  ::##@@##@@::  
+  %%@@--::@@::  
+  ::--..%%##    
+      ==@@**..  
+    ::..::%%==  
+    ##%%++**%%  
+    ..++%%@@**  
+------------------------------------------------
+digit-09e2a05d6bd2 (images/digit-09e2a05d6bd2.png) | true=7 | pred=9 | runner_up=7 | margin=1.034
+    ..++**##%%::
+    ==@@****@@--
+  ..##::  ++%%  
+  ::%%  ..%%::  
+  --++  ****    
+      ..%%::    
+      ++%%      
+      ##==      

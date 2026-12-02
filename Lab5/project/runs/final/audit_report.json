@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "errors": [],
+  "checked_artifacts": [
+    "runs/final/model.joblib",
+    "runs/final/train_metadata.json",
+    "runs/final/test_predictions.csv",
+    "runs/final/test_predictions_metadata.json",
+    "runs/final/test_metrics.json"
+  ],
+  "recomputed_test_correct": 198,
+  "recomputed_test_errors": 2,
+  "single_image_spot_checks": 5
+}

@@ -1,0 +1,11 @@
+{
+  "created_at_utc": "2026-12-02T08:55:49.330534+00:00",
+  "model_path": "runs/final/model.joblib",
+  "model_sha256": "a430c7e88a14199749024b0ef4363d9f6fcfc87782c58e26b8a6fe914a72655e",
+  "input_csv": "data/test.csv",
+  "input_csv_sha256": "acf7c24e5fdc78fc5b9f79566ae7a5313b9e48eba135511799eb0f4e72d4925b",
+  "out_csv": "runs/final/test_predictions.csv",
+  "out_csv_sha256": "80cd61cb96dc3b9053f7a03c865a94d3302308669ee7289e0a2743eaf10bba6e",
+  "n_predictions": 200,
+  "labels_read": false
+}

@@ -1,0 +1,16 @@
+name,family,scaler,cv5_mean_acc,cv5_std_acc,train_acc,val_acc,val_correct,val_errors,val_macro_f1,cv_and_fit_ms,val_infer_ms
+svm_rbf_intensity_C10.0,svm_rbf,intensity,0.9683,0.0238,1.0,0.975,195,5,0.9753,80.8,7.53
+knn_intensity_k3_dist,knn,intensity,0.97,0.01,1.0,0.965,193,7,0.9652,1849.6,7.72
+svm_rbf_standard_C3.0,svm_rbf,standard,0.955,0.0163,0.9983,0.965,193,7,0.9655,104.2,10.84
+svm_rbf_intensity_C1.0,svm_rbf,intensity,0.97,0.0245,0.9883,0.96,192,8,0.9602,90.2,8.73
+knn_intensity_k5_dist,knn,intensity,0.97,0.0135,1.0,0.96,192,8,0.9606,40.7,5.34
+knn_intensity_k5_unif,knn,intensity,0.97,0.0172,0.9717,0.96,192,8,0.9602,39.7,6.96
+svm_rbf_intensity_C3.0,svm_rbf,intensity,0.9683,0.0271,0.9983,0.96,192,8,0.9602,80.7,7.61
+knn_intensity_k7_dist,knn,intensity,0.965,0.02,1.0,0.955,191,9,0.9552,38.7,7.94
+svm_rbf_standard_C1.0,svm_rbf,standard,0.95,0.0197,0.995,0.955,191,9,0.9557,105.7,9.32
+logreg_intensity_C10.0,logreg,intensity,0.935,0.0244,1.0,0.955,191,9,0.9552,387.2,0.34
+logreg_intensity_C1.0,logreg,intensity,0.9417,0.0247,0.9767,0.945,189,11,0.9454,333.9,0.41
+logreg_standard_C1.0,logreg,standard,0.9283,0.0163,1.0,0.945,189,11,0.9449,164.1,0.52
+logreg_standard_C0.1,logreg,standard,0.9283,0.0201,0.9817,0.935,187,13,0.9354,140.8,0.58
+knn_standard_k5_dist,knn,standard,0.945,0.0113,1.0,0.925,185,15,0.9247,48.8,7.56
+logreg_intensity_C0.1,logreg,intensity,0.9283,0.0245,0.945,0.91,182,18,0.9097,192.6,0.37

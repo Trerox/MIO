@@ -1,0 +1,9 @@
+{
+  "model_family": "svm_rbf",
+  "scaler": "intensity",
+  "params": {
+    "C": 10.0,
+    "gamma": "scale"
+  },
+  "random_state": 42
+}

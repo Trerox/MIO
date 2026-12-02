@@ -1,0 +1,41 @@
+{
+  "created_at_utc": "2026-12-02T08:55:38.440220+00:00",
+  "train_csv": "data/train.csv",
+  "train_csv_sha256": "46e3031417ecaaebd6dd2ab80831bba33de48d2e89a41abfe7c7b5acddf120db",
+  "n_train_samples": 600,
+  "n_features": 64,
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "config": {
+    "model_family": "svm_rbf",
+    "scaler": "intensity",
+    "params": {
+      "C": 10.0,
+      "gamma": "scale"
+    },
+    "random_state": 42
+  },
+  "train_accuracy": 1.0,
+  "n_support_vectors": 359,
+  "model_path": "runs/final/model.joblib",
+  "model_sha256": "a430c7e88a14199749024b0ef4363d9f6fcfc87782c58e26b8a6fe914a72655e",
+  "validation_used_for_fit": false,
+  "test_used_for_fit": false,
+  "environment": {
+    "python": "3.12.10",
+    "scikit_learn": "1.9.0",
+    "numpy": "2.4.6",
+    "pillow": "12.2.0",
+    "joblib": "1.5.3"
+  }
+}
